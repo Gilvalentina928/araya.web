@@ -1,0 +1,218 @@
+/* --- RESET BÁSICO Y VARIABLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --naranja-principal: #E65100;
+    --naranja-suave: #F57C00;
+    --amarillo-brillante: #FFD54F;
+    --amarillo-fondo: #FFF8E1;
+    --blanco: #FFFFFF;
+    --texto-oscuro: #333333;
+    --gris-fondo-bloque: #FAFAFA;
+}
+
+body {
+    background-color: var(--amarillo-fondo);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* --- CABECERA / NAVBAR --- */
+.navbar {
+    background-color: var(--naranja-principal);
+    color: var(--blanco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar .logo h1 {
+    font-size: 1.4rem;
+}
+
+.navbar .logo p {
+    font-size: 0.85rem;
+    color: var(--amarillo-brillante);
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--amarillo-brillante);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background: linear-gradient(rgba(230, 81, 0, 0.85), rgba(245, 124, 0, 0.85)), #E65100;
+    color: var(--blanco);
+    text-align: center;
+    padding: 3.5rem 1.5rem;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--amarillo-brillante);
+}
+
+/* --- CONTENEDOR PRINCIPAL (<main>) --- */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.seccion-contenido {
+    background-color: var(--blanco);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    border-left: 6px solid var(--naranja-principal);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.seccion-contenido h2 {
+    color: var(--naranja-principal);
+    margin-bottom: 1.5rem;
+    font-size: 1.7rem;
+    border-bottom: 2px solid var(--amarillo-brillante);
+    padding-bottom: 0.4rem;
+}
+
+.subtitulo-seccion {
+    margin-bottom: 1.8rem;
+    color: #555;
+}
+
+/* --- BLOQUES GRANDES PARA HISTORIA Y LEYENDAS --- */
+.bloque-grande {
+    background-color: var(--gris-fondo-bloque);
+    border: 1px solid #FFE082;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.bloque-grande h3 {
+    color: var(--naranja-suave);
+    margin-bottom: 0.8rem;
+    font-size: 1.25rem;
+}
+
+.contenedor-leyendas {
+    margin-top: 1.5rem;
+}
+
+.contenedor-leyendas > h3 {
+    color: var(--naranja-principal);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.item-leyenda {
+    background-color: #FFFDE7;
+    border-left: 4px solid var(--amarillo-brillante);
+    padding: 1.2rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.item-leyenda h4 {
+    color: var(--naranja-suave);
+    margin-bottom: 0.4rem;
+}
+
+/* --- GRID Y BLOQUES DE INSTITUCIONES Y ESPACIOS --- */
+.grid-categorias-detalladas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.categoria-bloque {
+    background-color: var(--gris-fondo-bloque);
+    border: 1px solid #FFE082;
+    border-radius: 6px;
+    padding: 1.2rem;
+}
+
+.categoria-bloque > h3 {
+    background-color: var(--amarillo-brillante);
+    color: var(--texto-oscuro);
+    padding: 0.6rem;
+    border-radius: 4px;
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.lugar-detalle {
+    background-color: var(--blanco);
+    padding: 0.9rem;
+    border-radius: 4px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #E0E0E0;
+}
+
+.lugar-detalle h4 {
+    color: var(--naranja-principal);
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.lugar-detalle p {
+    font-size: 0.92rem;
+    color: #555;
+}
+
+/* --- SECCIÓN CONTACTO --- */
+.seccion-contacto {
+    background-color: #FFF3E0;
+    border-left-color: var(--naranja-suave);
+}
+
+.seccion-contacto p {
+    margin-bottom: 0.5rem;
+}
+
+/* --- PIE DE PÁGINA (FOOTER) --- */
+footer {
+    background-color: var(--texto-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+footer p:first-child {
+    color: var(--amarillo-brillante);
+    margin-bottom: 0.3rem;
+}
